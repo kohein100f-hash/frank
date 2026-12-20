@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Larvel shop</title>
+    <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>Larvel shop</h1>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" placeholder="search..products">
+                <button><i class="fas fa-search"></i></button>
+            </div> 
+
+            <div>
+                <ul class="navbar-links">
+                    <li>
+                        <a href="index.html" class="nav-item">Home</a>
+                    </li>
+                    <li>
+                        <a href="Products.html" class="nav-item">Products</a>
+                    </li>
+                    <li>
+                        <a href="Shop.html" class="nav-item">Shop</a>
+                    </li>
+                    <li>
+                        <a href="Contact.html" class="nav-item">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="product_section">
+        <nav class="product_container">
+            <div class="product_card">
+                <div class="img">
+                    <img src="./img/Apple.jpg" alt="">
+                </div>
+                <div class="details">
+                    <small>laptop</small>
+                    <h3>$3200</h3>
+                    <p></p>
+                </div>
+            </div>
+
+            <div class="product_card">
+                <div class="img">
+                    <img src="./img/watch.jpg" alt="">
+                </div>
+                <div class="details">
+                    <small>laptop</small>
+                    <h3>$3200</h3>
+                    <p></p>
+                </div>
+            </div>
+
+            <div class="product_card">
+                <div class="img">
+                    <img src="img/images (2).jfif" alt="">
+                </div>
+                <div class="details">
+                    <small>laptop</small>
+                    <h3>$3200</h3>
+                    <p></p>
+                </div>
+            </div>
+
+            <div class="product_card">
+                <div class="img">
+                    <img src="img/images (6).jfif" alt="">
+                </div>
+                <div class="details">
+                    <small>laptop</small>
+                    <h3>$3200</h3>
+                    <p></p>
+                </div>
+            </div>
+        </nav>
+    </main>
+
+    <section>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Larvel shop. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+      var swiper = new Swiper('.mySwiper', {
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+        loop: true,
+        autoplay: {delay: 3000},
+        speed: 2000,
+      });
+    </script>
+
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
