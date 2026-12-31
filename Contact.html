@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Larvel shop</title>
-    <!-- <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"/> -->
-    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer"> -->
-    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="./css/contact.css">
 
 </head>
 <body>
@@ -21,10 +21,12 @@
                 <button><i class="fas fa-search"></i></button>
             </div> 
 
-            <div>
-                <ul class="navbar-links">
+            <div class="navbar-demo-link">
+                <a href="#navbar-demo" class="demo"><i class="fa-solid fa-bars"></i></a>
+                <ul class="navbar-links" id="navbar-demo">
+                    <a href="#" class="close"><i class="fa-solid fa-xmark"></i></a>
                     <li>
-                        <a href="index.html" class="nav-item">Home</a>
+                        <a href="index.html" class="nav-item active">Home</a>
                     </li>
                     <li>
                         <a href="Products.html" class="nav-item">Products</a>
@@ -41,51 +43,78 @@
     </header>
 
     <main>
-        <nav class="slider-section">
-            <div class="swiper mySwiper">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <!-- <img src="./img/Apple.jpg" alt="iphone"> -->
-                         slide 1
+        <section class="contact-section">
+            <div class="contact-container">
+                <div class="left" data-aos="fade-right" data-aos-delay="800">
+                    <h1>Contact Us</h1>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>lavel@company.com</p>                          
+                        </div>
                     </div>
-                    <div class="swiper-slide">
-                        <!-- <img src="img/images4.jfif"> -->
-                         slide 2
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>(123) 456-7890</p>
+                        </div>
                     </div>
-                    <div class="swiper-slide">
-                        <!-- <img src="img/perfume.jfif"> -->
-                         slide 3
+
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Main Street, City, State 12345</p>
+                        </div>
                     </div>
                 </div>
-                <div class="swiper-button-next"></div>
-                <div class="swiper-button-prev"></div>
-            </div>
-        </nav>
 
-        <nav>
-            
-        </nav>
+                <div class="right" data-aos="fade-left" >
+                    <form action="">
+                        <div class="row">
+                            <div class="form-group">
+                                <label>Username</label>
+                                <input type="text" placeholder="Enter your name">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" placeholder="Enter your email">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Category</label>
+                            <select>
+                                <option>Account</option>
+                                <option>Banking</option>
+                                <option>Other...</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="5"></textarea>
+                        </div>
+                        <button type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
+
+
 
     <footer>
         <p>&copy; 2026 Larvel shop. All rights reserved.</p>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
-
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-
-    <script>
-      var swiper = new Swiper('.mySwiper', {
-        navigation: {
-          nextEl: '.swiper-button-next',
-          prevEl: '.swiper-button-prev',
-        },
-        loop: true,
-        autoplay: {delay: 3000},
-        speed: 2000,
-      });
-    </script>
 
     <script>
         AOS.init();

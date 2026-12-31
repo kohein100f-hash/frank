@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Larvel shop</title>
     <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"/>
-    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer"> -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/products.css">
 
 </head>
 <body>
@@ -40,31 +41,43 @@
         </nav>
     </header>
 
-    <main>
-        <nav class="slider-section">
+    <main class="main_swiper">
+        
+        <div class="slider-section" data-aos="fade-right">
             <div class="swiper mySwiper">
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
-                        <img src="./img/Apple.jpg" alt="iphone">
-                         <!-- slide 1 -->
+                        <img src="img/lamp.png" alt="iphone">
                     </div>
                     <div class="swiper-slide">
-                        <img src="img/images4.jfif">
-                         <!-- slide 2 -->
+                        <img src="img/clothes1.png">
                     </div>
                     <div class="swiper-slide">
-                        <img src="img/perfume.jfif">
-                         <!-- slide 3 -->
+                        <img src="img/img2.png">
                     </div>
                 </div>
-                <div class="swiper-button-next"></div>
-                <div class="swiper-button-prev"></div>
             </div>
-        </nav>
+        </div>
 
-        <nav>
-            
-        </nav>
+        <div data-aos="fade-up">
+            hfelldqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqsafasdffffffffffffffffff
+        </div>
+
+        <div class="slider-section" data-aos="fade-left">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="img/lamp.png" alt="iphone">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/clothes1.png">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="img/img2.png">
+                    </div>
+                </div>
+            </div>
+        </div>
     </main>
 
     <footer>
@@ -77,13 +90,11 @@
 
     <script>
       var swiper = new Swiper('.mySwiper', {
-        navigation: {
-          nextEl: '.swiper-button-next',
-          prevEl: '.swiper-button-prev',
-        },
+        
         loop: true,
         autoplay: {delay: 3000},
         speed: 2000,
+        effect: "fade" //cube , coverflow, slide
       });
     </script>
 

@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Larvel shop</title>
-    <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"/>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/shop.css">
 
 </head>
 <body>
@@ -17,14 +17,16 @@
             </div>
 
             <div class="search-bar">
-                <input type="text" placeholder="search..products">
+                <input type="search" placeholder="search..products">
                 <button><i class="fas fa-search"></i></button>
             </div> 
 
-            <div>
-                <ul class="navbar-links">
+            <div class="navbar-demo-link">
+                <a href="#navbar-demo" class="demo"><i class="fa-solid fa-bars"></i></a>
+                <ul class="navbar-links" id="navbar-demo">
+                    <a href="#" class="close"><i class="fa-solid fa-xmark"></i></a>
                     <li>
-                        <a href="index.html" class="nav-item">Home</a>
+                        <a href="index.html" class="nav-item active">Home</a>
                     </li>
                     <li>
                         <a href="Products.html" class="nav-item">Products</a>
@@ -40,77 +42,125 @@
         </nav>
     </header>
 
-    <main class="product_section">
-        <nav class="product_container">
-            <div class="product_card">
-                <div class="img">
-                    <img src="./img/Apple.jpg" alt="">
+    <section>
+        <nav class="product_section">
+            <div class="product_container">
+                <div class="product_card" data-aos="fade-right" data-aos-delay="800">
+                    <div class="product_img">
+                        <img src="img/accessor.png" alt="ring">
+                    </div>
+                    <div class="details">
+                        <h3>$320</h3>
+                    </div>
                 </div>
-                <div class="details">
-                    <small>laptop</small>
-                    <h3>$3200</h3>
-                    <p></p>
-                </div>
-            </div>
 
-            <div class="product_card">
-                <div class="img">
-                    <img src="./img/watch.jpg" alt="">
+                <div class="product_card" data-aos="fade-right" data-aos-delay="600">
+                    <div class="product_img">
+                        <img src="img/accessor9.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$420</h3>
+                    </div>
                 </div>
-                <div class="details">
-                    <small>laptop</small>
-                    <h3>$3200</h3>
-                    <p></p>
-                </div>
-            </div>
 
-            <div class="product_card">
-                <div class="img">
-                    <img src="img/images (2).jfif" alt="">
+                <div class="product_card">
+                    <div class="product_img">
+                        <img src="img/accessor8.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$321</h3>
+                    </div>
                 </div>
-                <div class="details">
-                    <small>laptop</small>
-                    <h3>$3200</h3>
-                    <p></p>
-                </div>
-            </div>
 
-            <div class="product_card">
-                <div class="img">
-                    <img src="img/images (6).jfif" alt="">
+                <div class="product_card">
+                    <div class="product_img">
+                        <img src="img/accessor7.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$500</h3>
+                    </div>
                 </div>
-                <div class="details">
-                    <small>laptop</small>
-                    <h3>$3200</h3>
-                    <p></p>
+
+                <div class="product_card">
+                    <div class="product_img">
+                        <img src="img/accessor6.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$600</h3>
+                    </div>
+                </div>
+
+                <div class="product_card">
+                    <div class="product_img">
+                        <img src="img/accessor5.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$670</h3>
+                    </div>
+                </div>
+
+                <div class="product_card">
+                    <div class="product_img">
+                        <img src="img/clothes.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$700</h3>
+                    </div>
+                </div>
+
+                <div class="product_card">
+                    <div class="product_img">
+                        <img src="img/accessor3.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$800</h3>
+                    </div>
+                </div>                
+               
+                <div class="product_card">
+                    <div class="product_img">
+                        <img src="img/clothe2.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$850</h3>
+                    </div>
+                </div>
+
+                <div class="product_card">
+                    <div class="product_img">
+                        <img src="img/clothes2.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$630</h3>
+                    </div>
+                </div>
+
+                <div class="product_card">
+                    <div class="product_img">
+                        <img src="img/lamp.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$666</h3>
+                    </div>
+                </div>
+
+                <div class="product_card">
+                    <div class="product_img">
+                        <img src="img/clothes1.png" alt="">
+                    </div>
+                    <div class="details">
+                        <h3>$321</h3>
+                    </div>
                 </div>
             </div>
         </nav>
-    </main>
-
-    <section>
-
     </section>
 
     <footer>
         <p>&copy; 2026 Larvel shop. All rights reserved.</p>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
-
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-
-    <script>
-      var swiper = new Swiper('.mySwiper', {
-        navigation: {
-          nextEl: '.swiper-button-next',
-          prevEl: '.swiper-button-prev',
-        },
-        loop: true,
-        autoplay: {delay: 3000},
-        speed: 2000,
-      });
-    </script>
 
     <script>
         AOS.init();

@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Larvel shop</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"/>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./css/style.css">
 
 </head>
 <body>
@@ -21,8 +22,10 @@
                 <button><i class="fas fa-search"></i></button>
             </div> 
 
-            <div>
-                <ul class="navbar-links">
+            <div class="navbar-demo-link">
+                <a href="#navbar-demo" class="demo"><i class="fa-solid fa-bars"></i></a>
+                <ul class="navbar-links" id="navbar-demo">
+                    <a href="#" class="close"><i class="fa-solid fa-xmark"></i></a>
                     <li>
                         <a href="index.html" class="nav-item active">Home</a>
                     </li>
@@ -46,26 +49,17 @@
 
             <div class="main_section">
                 <button>
-                    <a href=".product_section">View The Website</a>
+                    <a href="#product_section">View The Website</a>
                 </button>
             </div>
         </nav>
 
-        <nav>
-            <div>
-                
-            </div>
-            <div>
-
-            </div>
-        </nav>
     </main>
 
-    <section>
-        <nav class="product_section">
-            
+    <section style="background-color: bisque;">
+        <nav id="product_section">
             <div class="product_container">
-                <div class="product_card">
+                <div class="product_card" data-aos="fade-right" data-aos-delay="200">
                     <h2>Anime Accessories</h2>
                     <div class="product_img">
                         <img src="img/ring.png" alt="ring">
@@ -83,21 +77,33 @@
                         <img src="img/figure2.png" alt="">
                     </div>
                     <div class="details">
-                        <small></small>
-                        <h3></h3>
-                        <p></p>
+                        <button>
+                            <a href="Products.html">View Details</a>
+                        </button>
                     </div>
                 </div>
 
                 <div class="product_card">
                     <h2>Anime Clothes</h2>
                     <div class="product_img">
-                        <img src="" alt="">
+                        <img src="img/clothes.png" alt="">
                     </div>
                     <div class="details">
-                        <small></small>
-                        <h3></h3>
-                        <p></p>
+                        <button>
+                            <a href="Products.html">View Details</a>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product_card">
+                    <h2>Anime Accessories</h2>
+                    <div class="product_img">
+                        <img src="img/accessor.png" alt="">
+                    </div>
+                    <div class="details">
+                        <button>
+                            <a href="Products.html">View Details</a>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -108,5 +114,10 @@
         <p>&copy; 2026 Larvel shop. All rights reserved.</p>
     </footer>
 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
 </body>
 </html>
